@@ -5,5 +5,19 @@
   ],
   "pinDigests": true,
   "minimumReleaseAge": "14 days",
-  "rangeStrategy": "pin"
+  "rangeStrategy": "pin",
+  "packageRules": [
+    {
+      "matchManagers": ["npm"],
+      "matchPackageNames": [
+        "react",
+        "react-dom",
+        "react-router",
+        "react-router-dom",
+        "@types/react",
+        "@types/react-dom"
+      ],
+      "groupName": "React packages"
+    }
+  ]
 }

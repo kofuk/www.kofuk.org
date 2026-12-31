@@ -1,0 +1,7 @@
+# 14 days, in minutes.
+minimumReleaseAge: 20160
+
+onlyBuiltDependencies:
+  - esbuild
+  - sharp
+  - workerd

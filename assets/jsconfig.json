@@ -1,9 +1,8 @@
 {
  "compilerOptions": {
-  "baseUrl": ".",
   "paths": {
    "*": [
-    "../themes/Mainroad/assets/*"
+    "../../Mainroad/assets/*"
    ]
   }
  }

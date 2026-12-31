@@ -1,6 +1,6 @@
 baseurl = "https://www.kofuk.org/"
 title = "チラシの表の反対側"
-languageCode = "ja-jp"
+locale = "ja-jp"
 defaultContentLanguage = "ja"
 theme = "Mainroad"
 hasCJKLanguage = true

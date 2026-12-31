@@ -1,7 +1,7 @@
 {{ $url := .Get 0 }}
 {{ $title := "" }}
 {{ $description := "" }}
-{{ with (index .Site.Data.ogcard $url) }}
+{{ with (index hugo.Data.ogcard $url) }}
 {{ $title = .title }}
 {{ $description = .description }}
 {{ else }}
